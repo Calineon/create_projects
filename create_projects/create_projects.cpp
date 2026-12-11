@@ -1,21 +1,28 @@
-
 #include <iostream>
+#include <string>
+using namespace std;
+
 int main()
 {
-    std::cout << "player_X";
-    std::cout << "player_O";
-    std::string board3x3[3][3];
-    for (int i = 0; i < 3; i++) {
-        for (int j = 0; j < 3; j++) {
-            std::cout <<board3x3[i][j]<<" ";
-        }
-        char player_X = ' ';
-        char player_O = ' ';
-        if (board3x3[0][0] == " ") {
-            std::cin >> player_X;
-        }
-    }
+    int  space[3][3] = {
+        {0,1,2},
+        {1,2,3},
+        {2,3,4}
+    };
 
+    std::string new_space[3][3];
+    std::cin >> new_space[0][0];
+    std::cin >> new_space[1][2];
+
+
+    for (int i = 0; i < 3; i++) {
+        std::cout << "+----+" << "\n";
+        for (int j = 0; j < 3; j++) {
+            std::cout << space[i][j] << new_space[i][j] << "|";
+        }
+        std::cout << "\n";
+    }
+    std::cout << std::endl;
 
     return 0;
 }
